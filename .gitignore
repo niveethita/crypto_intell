@@ -1,0 +1,33 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# --- Secrets ---
+.env
+*.env.local
+
+# --- Generated data (grows every run, don't track) ---
+raw_data/*.jsonl
+logs/*.log
+
+# --- Airflow (Stage 5+) ---
+airflow/logs/
+airflow/airflow.db
+airflow/airflow.cfg
+airflow/webserver_config.py
+airflow/*.pid
+
+# --- Docker / Postgres volumes (Stage 8+) ---
+docker/pgdata/
+docker-compose.override.yml
+
+# --- OS / editor cruft ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Node (only relevant if the dashboard ends up using JS tooling) ---
+node_modules/
