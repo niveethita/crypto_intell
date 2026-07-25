@@ -22,3 +22,9 @@ RETRY_BACKOFF_BASE_SECONDS = 2
 
 RAW_DATA_DIR = "raw_data"
 LOG_DIR = "logs"
+
+DB_HOST = os.getenv("PGHOST", "localhost")
+DB_PORT = os.getenv("PGPORT", "5432")
+DB_NAME = os.getenv("PGDATABASE", "crypto")
+DB_USER = os.getenv("PGUSER", "postgres")
+DB_PASSWORD = os.getenv("PGPASSWORD", "postgres")
