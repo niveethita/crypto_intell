@@ -1,0 +1,12 @@
+name: crypto_lakehouse
+version: "1.0.0"
+profile: crypto_lakehouse
+
+models:
+  crypto_lakehouse:
+    silver:
+      +schema: silver
+      +materialized: table
+    gold: 
+      +schema: gold
+      +materialized: table

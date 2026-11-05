@@ -31,3 +31,8 @@ docker-compose.override.yml
 
 # --- Node (only relevant if the dashboard ends up using JS tooling) ---
 node_modules/
+
+# --- dbt ---
+transformations/target/
+transformations/dbt_packages/
+transformations/logs/

@@ -7,3 +7,8 @@
 2026-07-23 15:26:35,852 INFO Saved tick to raw_data\raw_20260723.jsonl
 2026-07-23 15:27:36,895 INFO Saved tick to raw_data\raw_20260723.jsonl
 2026-07-23 15:28:37,923 INFO Saved tick to raw_data\raw_20260723.jsonl
+2026-11-05 08:38:44,964 INFO Starting ingestion loop (interval=60s)
+2026-11-05 08:38:46,301 INFO Saved tick to raw_data\raw_20261105.jsonl
+2026-11-05 08:39:47,620 INFO Saved tick to raw_data\raw_20261105.jsonl
+2026-11-05 08:40:48,916 INFO Saved tick to raw_data\raw_20261105.jsonl
+2026-11-05 08:41:50,345 INFO Saved tick to raw_data\raw_20261105.jsonl

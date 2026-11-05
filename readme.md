@@ -73,20 +73,20 @@ The pipeline decouples **ingestion** from **processing** using a message broker 
 
 ## Build Roadmap
 
-### Stage 0 — Planning *(2 days)*
+### Stage 0 — Planning *(2 days)* done
 Understand the full architecture before writing any code.
 
 - Learn: ETL vs ELT, batch vs streaming, Kafka/Redpanda basics, Airflow basics, medallion architecture, star schema
 - Deliverables: architecture diagram, folder structure, database design, README draft
 
-### Stage 1 — Live Data Ingestion *(Week 1)*
+### Stage 1 — Live Data Ingestion *(Week 1)* done
 Pull live market data for BTC, ETH, SOL, and BNB every minute; write to local JSON — no database yet.
 
 - Learn: REST APIs, `requests`, `asyncio`, JSON, authentication, pagination, rate limits, retry logic
 - Deliverables: `ingestion.py`, `config.py`, `logs/`, `raw_data/`
 - Skills: API integration, logging, error handling
 
-### Stage 2 — Database *(Week 2)*
+### Stage 2 — Database *(Week 2)* done
 Persist data properly instead of flat files.
 
 - Learn: PostgreSQL, `psycopg`, SQLAlchemy (optional)
